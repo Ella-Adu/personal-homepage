@@ -1,0 +1,11 @@
+{
+  "name": "vcard-personal-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "live-server --port=8080 --no-browser --wait=100 --mount=/:./"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
